@@ -11,6 +11,25 @@ O `___` é onde entra o tema (licitação, pregão, edital, dispensa, SICAF, log
 - Logística em outro estado: falar em fornecedor parceiro perto do órgão e nota fiscal estruturada (venda à ordem / remessa por conta e ordem). Evitar a palavra "triangulação", que soa como irregularidade para quem não é do meio.
 - Carrossel abre com a marca e um gancho relevante e fecha com a marca. Formato 4:5.
 
+## Como usar (regra do Roberto)
+
+- O gancho é a abertura do post. Ele substitui o "Você sabia?": não usar esse rótulo de novo.
+- Cada post usa um gancho diferente do banco. Antes de escolher, conferir no `midia/registro-posts.md` quais números já saíram e não repetir.
+- O gancho vai grande na capa, como título. O fato com número e fonte fica embaixo, menor.
+- O `___` vira um tema de licitação. Quando o gancho não encaixa direto, adaptar a frase mantendo a estrutura (ver exemplos abaixo).
+
+## Exemplos de adaptação para licitação
+
+- **27** — Como cortar pela metade o tempo de montar uma proposta.
+- **61** — Quando eu comecei a licitar, eu não fazia ideia do que estava fazendo.
+- **63** — Eu achava que, tendo o melhor preço, eu tinha que dar o menor lance. Hoje vejo isso como margem jogada fora.
+- **77** — O que eu aprendi sobre paciência acompanhando uma licitação por semanas, até o resultado sair.
+- **36** — O truque que me ajuda a focar no edital certo.
+- **47** — O erro que todo iniciante comete na habilitação.
+- **14** — Todo mundo complica o SICAF. O segredo é outro.
+- **25** — O checklist que eu sigo antes de cada pregão.
+- **17** — O mito sobre a dispensa que deixa muita gente parada. (usado em 02/12/2026)
+
 ## Ganchos já adaptados
 
 - **Logística em outro estado** — "Todo mundo me disse que isso não ia dar certo. E deu." Quem ganha licitação longe se preocupa com a entrega. A Área da Licitação conecta fornecedores parceiros perto do órgão, com a nota fiscal estruturada, e a entrega vai direto no órgão.
