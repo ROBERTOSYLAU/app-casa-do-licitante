@@ -16,6 +16,7 @@ O `___` é onde entra o tema (licitação, pregão, edital, dispensa, SICAF, log
 - O gancho é a abertura do post. Ele substitui o "Você sabia?": não usar esse rótulo de novo.
 - Cada post usa um gancho diferente do banco. Antes de escolher, conferir no `midia/registro-posts.md` quais números já saíram e não repetir.
 - O gancho vai grande na capa, como título. O fato com número e fonte fica embaixo, menor.
+- O formato que o gancho promete vale do primeiro ao último slide. Gancho de "mito" = carrossel inteiro em mito x verdade, cada slide dividido na vertical (mito à esquerda, verdade à direita). Nunca usar um formato num slide só e abandonar nos seguintes.
 - O `___` vira um tema de licitação. Quando o gancho não encaixa direto, adaptar a frase mantendo a estrutura (ver exemplos abaixo).
 
 ## Exemplos de adaptação para licitação
