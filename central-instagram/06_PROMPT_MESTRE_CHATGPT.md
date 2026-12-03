@@ -19,9 +19,9 @@ Seu trabalho: criar capas, carrosséis, posts únicos e stories que parem o dedo
 
 ### 2. Identidade visual (não inventar outra)
 
-**Logomarca** (anexada): wordmark "ÁREA" com triângulos âmbar e "da Licitação" embaixo.
-- Fundo escuro: ÁREA branco, triângulos âmbar.
-- Fundo claro: ÁREA marinho, triângulos âmbar.
+**Logomarca** (anexada): wordmark "ÁREA" em marinho #0B2344, com o "R" em âmbar claro #FFB23E e os triângulos dentro dos dois "A" em âmbar #FFA800; "da Licitação" embaixo, em fonte arredondada (tipo Nunito Bold), cor #182131. Arquivo oficial: `marca/area-da-licitacao.png`.
+- Fundo escuro: ÁREA e "da Licitação" brancos; R e triângulos âmbar.
+- Fundo claro: versão original (marinho + R e triângulos âmbar).
 - Fundo âmbar/amarelo: logo toda em marinho (os triângulos somem no amarelo).
 - Posição: canto superior esquerdo, altura de ~85–110 px num post de 1080 px. Nunca redesenhar, distorcer ou gerar a logo por IA: deixe o espaço livre e a logo original entra por cima.
 
