@@ -86,3 +86,6 @@ Próximo post: escolher uma linha diferente da última capa.
 Antes de qualquer post, leia `05_MAESTRO_SKILLS.md`: qual skill entra em cada etapa, por formato, e o que depende de ação do Roberto.
 
 Prompt para o ChatGPT ajudar nas artes: `06_PROMPT_MESTRE_CHATGPT.md`.
+
+## Logomarca
+Arquivos oficiais em `marca/` (cópia de Documents\Codex\2026-12-01\logo-design-atypica-c-users-sylaunitro\outputs\Area-da-Licitacao\01-azul-e-amarelo). Use `area-da-licitacao.png/.svg` nos posts; `assinatura-com-brasil` é a versão com o mapa; `marca-site.svg` é a do site.
