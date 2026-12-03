@@ -1,5 +1,2 @@
-# Registro de posts — @areadalicitacao
-
-data | formato | tema | gancho | link | alcance | salvamentos | envios
----|---|---|---|---|---|---|---
-2026-12-02 | carrossel 7 slides, mito x verdade | dispensa por valor: 4 mitos | O mito sobre a dispensa que deixa muita gente parada (banco #17) | media id 18133044973895912 (substituiu 18018459926973331, apagado) | | | 
+O registro oficial agora fica em central-instagram/01_REGISTRO_DE_POSTS.md.
+A pasta midia/2026-12-02-dispensa-v3 continua aqui porque o post publicado usa esses links.
