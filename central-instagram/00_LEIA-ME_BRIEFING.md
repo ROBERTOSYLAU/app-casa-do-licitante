@@ -84,3 +84,5 @@ Próximo post: escolher uma linha diferente da última capa.
 
 ## Maestro das skills
 Antes de qualquer post, leia `05_MAESTRO_SKILLS.md`: qual skill entra em cada etapa, por formato, e o que depende de ação do Roberto.
+
+Prompt para o ChatGPT ajudar nas artes: `06_PROMPT_MESTRE_CHATGPT.md`.
