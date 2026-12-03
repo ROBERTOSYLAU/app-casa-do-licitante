@@ -81,3 +81,6 @@ Próximo post: escolher uma linha diferente da última capa.
 - Depois de 15/12/2026: post novo com a alíquota da CBS definida pelo Senado.
 - Confirmar na Nota Técnica do Portal NF-e os campos de compra governamental antes de usar em arte.
 - Merge do PR `marketing/ganchos-copy` no GitHub.
+
+## Maestro das skills
+Antes de qualquer post, leia `05_MAESTRO_SKILLS.md`: qual skill entra em cada etapa, por formato, e o que depende de ação do Roberto.
